@@ -11,3 +11,9 @@ Realistically, we should be looking at an ESP32 module for a muC, as they tend t
 [Aliexpress Storefront](https://www.aliexpress.com/wholesale?trafficChannel=main&d=y&CatId=400103&SearchText=esp32&ltype=wholesale&SortType=default&page=1)
 [Amazon Storefront](https://www.amazon.com/s?k=esp32&crid=1PFEHUOG0QJH6&sprefix=esp3%2Caps%2C144&ref=nb_sb_noss_2)
 
+Articles about ESP32 ML:
+[SWA](https://www.survivingwithandroid.com/esp32-machine-learning-knn-classifier-tcs3200/)
+[Hackster](https://www.hackster.io/suria/deep-learning-with-esp32-4f892e)
+[Bouvet](https://www.bouvet.no/bouvet-deler/machine-learning-with-esp32)
+
+[Hackaday](https://hackaday.com/tag/esp32/) Also has tons of articles relevant to ESP32 usage, and other people's projects.
